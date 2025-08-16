@@ -1,8 +1,27 @@
-# React + Vite
+# 🧮 BMI Calculator (React + Tailwind CSS)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A beautiful and responsive Body Mass Index (BMI) calculator built with **React** and **Tailwind CSS**.  
+It calculates BMI from the user's height and weight, displays the result with **color-coded categories**,  
+and provides **health recommendations** for each category.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📌 Features
+- **BMI Calculation**: Uses the formula `BMI = weight / (height * height)` (in metric units).
+- **Modern UI**: Gradient backgrounds, animations.
+- **Category Feedback**:
+  - ⚠️ Underweight
+  - ✅ Normal weight
+  - ⚡ Overweight
+  - 🚨 Obesity
+- **Responsive Design**: Works on mobile, tablet, and desktop.
+- **Instant Recommendations**: Short tips based on BMI category.
+
+---
+
+## 🛠 Tech Stack
+- **React** — Frontend library
+- **Tailwind CSS** — Styling framework
+
+
+
